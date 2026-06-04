@@ -7,4 +7,4 @@
 
 CPU=24
 module load earlgrey
-earlGrey -g AF293.genome -s "Aspergillus fumigatus" -o EarlGrey_AF293 -r fungi -t $CPU
+earlGrey -g AF293.genome -s "Aspergillus_fumigatus_AF293" -o EarlGrey_AF293 -r fungi -t $CPU
